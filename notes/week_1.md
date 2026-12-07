@@ -10,10 +10,6 @@ Results are relevant: all top 5 are Machine Learning Engineer / Data Scientist p
 (top score 0.523). The query words appear literally in titles and descriptions, which is
 exactly what TF-IDF is good at.
 
-Side issue: before deduplication, results 3–5 were the same posting repeated three times.
-`load_corpus.py` now drops rows with identical title + description: 33,245 → 30,587 documents
-(2,658 duplicates removed).
-
 ### Bad query
 
 **Query:** `work from home`
@@ -32,14 +28,6 @@ The top results are "Improvement Engineer", "Application Security Engineer" and 
 Engineer". The query is matched as two independent words, so any posting that repeats
 *engineer* a lot ranks high, even if it is not a software job. Only results 4–5 are real
 software engineering roles.
-
-### For comparison
-
-- `nurse` vs `RN`: both work, because postings usually write "Registered Nurse (RN)", so the
-  abbreviation and the full form co-occur in the text.
-- `lawyer` vs `attorney`: `attorney` scores much higher (0.637 vs 0.259), since US postings
-  mostly say *attorney*. `lawyer` still finds attorney jobs only because some descriptions
-  contain both words.
 
 ## Time capsule (LLM without RAG)
 
