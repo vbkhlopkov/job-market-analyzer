@@ -6,10 +6,12 @@ TODO: one or two sentences describing the project.
 
 ## Corpus
 
-- **Name:** TODO
-- **Source:** TODO (URL)
-- **Size:** TODO documents
-- **Licence:** TODO
+- **Name:** LinkedIn Job Postings
+- **Source:** https://huggingface.co/datasets/xanderios/linkedin-job-postings
+- **Size:** ~33,000 job postings (title + description, plus salary, location, experience level, work type)
+- **Licence:** MIT
+
+The CSV is not committed. Download `job_postings.csv` from the source page into `data/`.
 
 ## Setup
 
@@ -29,4 +31,4 @@ python llm_check.py
 
 ## Week 1 Progress
 
-TODO: 4–5 sentences.
+I set up the repository with a virtual environment, a `.gitignore` and a `requirements.txt`, and wrote `load_corpus.py` and a TF-IDF search baseline (`baseline_search.py`). I chose the LinkedIn Job Postings dataset (~33,000 postings, MIT licence) because job descriptions are long, varied English texts with useful metadata (salary, location, experience level) for a job market search project. The first test query, "data scientist python machine learning", returned relevant results, but positions 3–5 were the exact same posting repeated three times. The dataset contains duplicate postings (identical title and description), so I added a deduplication step to `load_corpus.py` with `drop_duplicates(subset=["title", "description"])`.
