@@ -6,8 +6,8 @@
 
 **Query:** `data scientist python machine learning`
 
-Results are relevant: all top 5 are Machine Learning Engineer / Data Scientist postings
-(top score 0.523). The query words appear literally in titles and descriptions, which is
+Results are relevant: all top 5 are machine learning, data science or Python data roles
+(top score 0.524). The query words appear literally in titles and descriptions, which is
 exactly what TF-IDF is good at.
 
 ### Bad query
@@ -40,14 +40,14 @@ conditions does the Home Hospital treat?
 **Answer:**
 
 > 1. **Work Schedule**: The job is available for the evenings, which implies that the work will
->    be performed during the evening hours.
+> be performed during the evening hours.
 > 2. **Education**: There is no specific educational requirement mentioned in the job posting.
 > 3. **Medical Conditions Treated**: The hospital, MGH, specifically treats "adult acute and
->    chronic illnesses." This suggests that the home hospital team is dedicated to providing
->    care for individuals with various medical conditions, including acute illnesses that
->    require immediate attention and chronic conditions that require ongoing management. This
->    could include conditions such as diabetes, heart disease, or other serious health issues
->    that require regular medical supervision and treatment.
+> chronic illnesses." This suggests that the home hospital team is dedicated to providing
+> care for individuals with various medical conditions, including acute illnesses that
+> require immediate attention and chronic conditions that require ongoing management. This
+> could include conditions such as diabetes, heart disease, or other serious health issues
+> that require regular medical supervision and treatment.
 
 **Verdict:** the model has not seen the posting and answers from the job title alone.
 - Schedule: "Evenings" is just repeated from the title; the actual hours
