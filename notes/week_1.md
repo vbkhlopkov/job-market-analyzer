@@ -50,7 +50,7 @@ conditions does the Home Hospital treat?
 >    that require regular medical supervision and treatment.
 
 **Verdict:** the model has not seen the posting and answers from the job title alone.
-- Schedule: vague but not wrong. "Evenings" is just repeated from the title; the actual hours
+- Schedule: "Evenings" is just repeated from the title; the actual hours
   (12:00pm–8:30pm, Mon–Fri, weekend rotation) are missing.
 - Education: wrong. It claims there is no requirement; the posting requires a high school
   diploma and prefers a bachelor's degree.
@@ -58,7 +58,7 @@ conditions does the Home Hospital treat?
   guesses (diabetes, heart disease) mostly miss the real list; only heart disease loosely
   matches heart failure.
 
-**What the posting actually says (ground truth for Week 5):**
+**What the posting actually says:**
 - Schedule: full-time, 40 hours, Monday–Friday 12:00pm–8:30pm, with a rotation for weekend
   and holiday shifts.
 - Education: high school diploma required, bachelor's degree preferred; hospital
